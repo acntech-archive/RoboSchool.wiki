@@ -12,6 +12,14 @@ https://docker-curriculum.com/
 Github to RL school with learning material and docker environment for development
 https://github.com/yandexdataschool/Practical_RL
 
+
+### Omniboard usage
+
+How to setup omniboard and how to use it
+
+https://github.com/vivekratnavel/omniboard/blob/master/docs/usage.md
+
+
 Project Organization
 ------------
 
