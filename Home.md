@@ -13,6 +13,9 @@ Github to RL school with learning material and docker environment for developmen
 https://github.com/yandexdataschool/Practical_RL
 
 
+https://github.com/beaupletga/Curve-Fever 
+
+
 ### Omniboard usage
 
 How to setup omniboard and how to use it
