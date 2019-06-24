@@ -1,5 +1,14 @@
 #Welcome to the RoboSchool wiki!
 
+## Resources
+
+### Pommerman
+
+Implementation of playing with fire for training AI agents
+
+https://www.pommerman.com/
+
+
 ## Learning material
 
 ### Tutorial for Docker
