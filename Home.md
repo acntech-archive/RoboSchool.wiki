@@ -11,6 +11,10 @@ https://www.pommerman.com/
 
 ## Learning material
 
+Article on different types of DQN
+
+https://roberttlange.github.io/posts/2019/08/blog-post-5/
+
 ### Tutorial for Docker
 
 This tutorial covers all material used in this repo
