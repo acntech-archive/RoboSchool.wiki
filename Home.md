@@ -15,10 +15,41 @@ Article on different types of DQN
 
 https://roberttlange.github.io/posts/2019/08/blog-post-5/
 
-### Tutorial for Docker
+### Docker
 
 This tutorial covers all material used in this repo
 https://docker-curriculum.com/
+
+## Omniboard and mongoDB
+
+https://github.com/vivekratnavel/omniboard/blob/master/docs/usage.md
+
+Omniboard and mongo DB must be run and also be able to talk with each other. This can be obtained by starting them on the same docker network. First, create a new docker network or use an existing network
+
+``` docker network create omniboard-network ```
+
+We now have a network on which to run the docker containers. The mongodb and omniboard container should use the same docker network
+
+``` docker run --rm --name mongo-container --net omniboard-network -d mongo ```
+
+Then run the omniboard network 
+
+``` docker run --rm -d -p 9000:9000 --name omniboard --net=omniboard-network vivekratnavel/omniboard -m MONGODB_CONTAINER:27017:sacred ```
+
+
+## Docker RL development environment
+
+To start up a RL environment with a jupyter notebook running, write:
+
+``` docker run --rm -it -v pwd:/notebooks -p 8888:8888 justheuristic/practical_rl ```
+
+Go to localhost:8888 and insert the token from the console to log in. A RL environment image has been made for this projects and can be run by 
+
+``` docker run --rm -it -p 8888:8888 fabiansd/rl-env bash ```
+
+You will then start up a linux container with all the necessary libraries installed. Here you can run python scripts and linux commands, and also start jupyter by typing
+
+``` sh /RoboSchool/src/run_jyputer.sh ```
 
 ### RL school
 
@@ -27,13 +58,6 @@ https://github.com/yandexdataschool/Practical_RL
 
 
 https://github.com/beaupletga/Curve-Fever 
-
-
-### Omniboard usage
-
-How to setup omniboard and how to use it
-
-https://github.com/vivekratnavel/omniboard/blob/master/docs/usage.md
 
 
 Project Organization
