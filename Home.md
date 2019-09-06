@@ -15,12 +15,12 @@ Article on different types of DQN
 
 https://roberttlange.github.io/posts/2019/08/blog-post-5/
 
-### Docker
+## Docker
 
 This tutorial covers all material used in this repo
 https://docker-curriculum.com/
 
-## Omniboard and mongoDB
+### Omniboard and mongoDB
 
 https://github.com/vivekratnavel/omniboard/blob/master/docs/usage.md
 
@@ -37,7 +37,7 @@ Then run the omniboard network
 ``` docker run --rm -d -p 9000:9000 --name omniboard --net=omniboard-network vivekratnavel/omniboard -m MONGODB_CONTAINER:27017:sacred ```
 
 
-## Docker RL development environment
+### Docker RL development environment
 
 To start up a RL environment with a jupyter notebook running, write:
 
@@ -51,7 +51,11 @@ You will then start up a linux container with all the necessary libraries instal
 
 ``` sh /RoboSchool/src/run_jyputer.sh ```
 
-### RL school
+## Parallellization with Tensorflow
+
+https://www.tensorflow.org/guide/performance/overview
+
+## RL school
 
 Github to RL school with learning material and docker environment for development
 https://github.com/yandexdataschool/Practical_RL
@@ -60,7 +64,7 @@ https://github.com/yandexdataschool/Practical_RL
 https://github.com/beaupletga/Curve-Fever 
 
 
-Project Organization
+## Project Organization
 ------------
 
 
